@@ -1,32 +1,101 @@
-<h1 align="center">Hi 👋, I'm Md.Najmus Sakib Rafi.</h1>
-<h3 align="center">A passionate Competitive Programmer from Bangladesh.</h3>
+<!-- The pictures live in /assets. Each has a dark and a light version, and GitHub shows the one that matches the visitor's theme. -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sakibrafi2002&label=Profile%20views&color=0e75b6&style=flat" alt="sakibrafi2002" /> </p>
-
-- 🌱 I’m currently learning **Full Stack Web Development at Programming Hero.**
-
-- 👨‍💻 All of my projects are available at [https://github.com/sakibrafi2002?tab=repositories](https://github.com/sakibrafi2002?tab=repositories)
-
-- 💬 Ask me about **Competitive Programming.**
-
-- 📫 How to reach me **sakibrafi2001@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sakibrafi2001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sakibrafi2001" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sakibrafi2001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sakibrafi2001" height="30" width="40" /></a>
-<a href="https://fb.com/sakibrafi2001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sakibrafi2001" height="30" width="40" /></a>
-<a href="https://instagram.com/sakibrafi2001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sakibrafi2001" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/musafir_sakib" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="musafir_sakib" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/musafir_rafi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="musafir_rafi" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/musafir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="musafir" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/musafir_rafi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="musafir_rafi" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@musafir_rafi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@musafir_rafi" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/musafir_rafi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="musafir_rafi" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/musafir_rafi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="musafir_rafi" height="30" width="40" /></a>
+<p>
+<a href="https://sakibrafi2001.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <img src="./assets/header-light.svg" width="100%" alt="Md. Najmus Sakib Rafi, software developer and competitive programmer from Chittagong, Bangladesh">
+  </picture>
+</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://sakibrafi2001.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://sakibrafi2001.vercel.app/Md-Najmus-Sakib-Rafi-Resume.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sakibrafi2001/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/musafir"><b>Codeforces</b></a> &nbsp;·&nbsp;
+  <a href="mailto:sakibrafi2001@gmail.com"><b>Email</b></a>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sakibrafi2002&" alt="sakibrafi2002" /></p>
+I build full-stack web applications with Next.js, TypeScript and Node.js. Behind that work are more than 1,100 solved problems on Codeforces and published research on deep learning for medical imaging.
+
+- **Junior Software Developer** at [WellStack365](https://wellstack365.com/), turning client requirements into clear direction for developers and contributing code
+- **Business Development Manager** at [City Solution](https://www.citysolution.com.bd), matching organizations with the right IT, security and software solutions
+- **BSc in Computer Science and Engineering**, International Islamic University Chittagong, 2026, CGPA 3.78
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://equipment-rental-server-3ppr.vercel.app/"><img src="https://sakibrafi2001.vercel.app/projects/equipment-rental.jpg" width="100%" alt="Equipment Rental Platform home page"></a>
+      <h3>Equipment Rental Platform</h3>
+      <p>A marketplace where owners list equipment and customers search, book and pay for rentals.</p>
+      <p><em>Next.js, TypeScript, Express.js, MongoDB, Stripe</em></p>
+      <p><a href="https://equipment-rental-server-3ppr.vercel.app/">Live site</a> · <a href="https://github.com/sakibrafi2002/equipment-rental-client">Client code</a> · <a href="https://github.com/sakibrafi2002/equipment-rental-server">Server code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hopehive-client.vercel.app/"><img src="https://sakibrafi2001.vercel.app/projects/hopehive.jpg" width="100%" alt="HopeHive home page"></a>
+      <h3>HopeHive</h3>
+      <p>A community platform where neighbours create, join and track local social service events.</p>
+      <p><em>Next.js, TypeScript, Express.js, MongoDB, Better Auth</em></p>
+      <p><a href="https://hopehive-client.vercel.app/">Live site</a> · <a href="https://github.com/sakibrafi2002/hopehive-client">Client code</a> · <a href="https://github.com/sakibrafi2002/hopehive-server">Server code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bazardor-indol.vercel.app/"><img src="https://sakibrafi2001.vercel.app/projects/bazardor.jpg" width="100%" alt="BazarDor home page"></a>
+      <h3>BazarDor (বাজার দর)</h3>
+      <p>A Bangla-first web app that shows today's market prices of everyday essentials.</p>
+      <p><em>Next.js, TypeScript, Tailwind CSS, MongoDB, Better Auth</em></p>
+      <p><a href="https://bazardor-indol.vercel.app/">Live site</a> · <a href="https://github.com/sakibrafi2002/bazardor">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fitlog-omega-five.vercel.app/"><img src="https://sakibrafi2001.vercel.app/projects/fitlog.jpg" width="100%" alt="FitLog home page"></a>
+      <h3>FitLog</h3>
+      <p>A gym companion for browsing workouts, planning today's lifts and saving others for later.</p>
+      <p><em>Next.js, TypeScript, Tailwind CSS, daisyUI</em></p>
+      <p><a href="https://fitlog-omega-five.vercel.app/">Live site</a> · <a href="https://github.com/sakibrafi2002/fitlog">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+Built with Python and Django:
+
+- [Property Management System](https://github.com/sakibrafi2002/Property-Management-System), a REST API for buildings, flats, tenants, rent and maintenance requests
+- [Student Management System](https://github.com/sakibrafi2002/Django-Authentication-App-Student-Management-System-), separate accounts for students and teachers, built by a team of three
+
+## Competitive programming
+
+| Result | Contest |
+| :-- | :-- |
+| **Champion** | IIUC Intra University Programming Contest, Spring 2023, junior team category (Team_Palindrome) |
+| **Second runner-up** | IIUC Intra University Programming Contest, Autumn 2023, category 2 (Team_Palindrome) |
+| **4th place** | Programming Hero National Hackathon 2024 |
+| **Pupil, peak rating 1268** | [Codeforces](https://codeforces.com/profile/musafir), with more than 1,100 problems solved |
+
+## Research
+
+- [Privacy-Preserving Federated Deep Learning for Multi-Class Liver Fibrosis Staging from Ultrasound Images](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=C32-a2oAAAAJ&citation_for_view=C32-a2oAAAAJ:u-x6o8ySG0sC), IEEE
+- [Development and Comparative Analysis of Deep Learning Models for Multiclass Classification of Liver Conditions in Ultrasound Imaging](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=C32-a2oAAAAJ&citation_for_view=C32-a2oAAAAJ:u5HHmVD_uO8C)
+
+## Tech stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <img src="./assets/stack-light.svg" width="620" alt="TypeScript, JavaScript, Python, C++, C, React, Next.js, Tailwind CSS, Node.js, Express.js, Django, MongoDB, PostgreSQL, Git, Figma and Vercel">
+  </picture>
+</p>
+
+- **Languages:** JavaScript, TypeScript, Python, C, C++
+- **Frontend:** React.js, Next.js, Tailwind CSS, shadcn/ui, HTML5, CSS3
+- **Backend and database:** Node.js, Express.js, Django, MongoDB, Mongoose, PostgreSQL
+- **Authentication and payments:** JWT, Better Auth, role-based access, Stripe, SSLCommerz
+- **Tools and deployment:** Git, GitHub, Postman, Linux, Figma, Photoshop, Arduino, Vercel, Render, Netlify
+
+## Find me elsewhere
+
+**Coding:** [LeetCode](https://www.leetcode.com/musafir_rafi) · [CodeChef](https://www.codechef.com/users/musafir_sakib) · [HackerRank](https://www.hackerrank.com/musafir_rafi) · [HackerEarth](https://www.hackerearth.com/@musafir_rafi) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/musafir_rafi) · [Topcoder](https://www.topcoder.com/members/musafir_rafi)
+
+**Social:** [Facebook](https://fb.com/sakibrafi2001) · [Instagram](https://instagram.com/sakibrafi2001) · [X](https://twitter.com/sakibrafi2001)
