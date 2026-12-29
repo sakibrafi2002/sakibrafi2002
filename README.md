@@ -4,7 +4,7 @@
 <a href="https://sakibrafi2001.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" width="100%" alt="Md. Najmus Sakib Rafi, software developer and competitive programmer from Chittagong, Bangladesh">
+    <img src="./assets/header-light.svg" width="100%" alt="Md. Najmus Sakib Rafi, software engineer and competitive programmer from Chittagong, Bangladesh">
   </picture>
 </a>
 </p>
