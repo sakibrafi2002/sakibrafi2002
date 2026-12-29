@@ -19,7 +19,7 @@
 
 I build full-stack web applications with Next.js, TypeScript and Node.js. Behind that work are more than 1,100 solved problems on Codeforces and published research on deep learning for medical imaging.
 
-- **Junior Software Developer** at [WellStack365](https://wellstack365.com/), turning client requirements into clear direction for developers and contributing code
+- **Junior Software Engineer** at [WellStack365](https://wellstack365.com/), turning client requirements into clear direction for developers and contributing code
 - **Business Development Manager** at [City Solution](https://www.citysolution.com.bd), matching organizations with the right IT, security and software solutions
 - **BSc in Computer Science and Engineering**, International Islamic University Chittagong, 2026, CGPA 3.78
 
